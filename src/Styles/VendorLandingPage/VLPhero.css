@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.vlp-hero-container {
+  background-color: #FDF4F3;
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.vlp-hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* === LEFT TEXT SECTION === */
+.vlp-hero-text {
+  flex: 1;
+  min-width: 280px;
+  padding-right: 40px;
+}
+
+.vlp-hero-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.3;
+}
+
+.vlp-hero-title-prefix {
+  color: #FF7F41;
+}
+
+.vlp-hero-dynamic {
+  color: #000;
+  font-weight: 700;
+  display: inline-block;
+  margin-left: 0px;
+  animation: fadeSlide 1s ease;
+}
+
+@keyframes fadeSlide {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.vlp-hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #FF7F41;
+}
+
+.vlp-hero-highlight {
+  color: #FF7F41;
+}
+
+.vlp-hero-description {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 10px;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+/* === RIGHT REGISTRATION BOX === */
+.vlp-hero-register {
+  flex: 0.8;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+.vlp-hero-register-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 35px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.vlp-hero-register-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.vlp-hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.vlp-hero-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #000;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.vlp-hero-check-icon {
+  width: 20px;
+  height: 20px;
+  color: #FF7F41;
+}
+
+.vlp-hero-register-btn {
+  background-color: #FF7F41;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+.vlp-hero-register-btn:hover {
+  background-color: #ff955f;
+}
+
+/* === Responsive === */
+@media (max-width: 992px) {
+  .vlp-hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .vlp-hero-text {
+    padding-right: 0;
+  }
+
+  .vlp-hero-register {
+    justify-content: center;
+  }
+}
